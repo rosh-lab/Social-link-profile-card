@@ -1,0 +1,52 @@
+h1
+{
+    color: white;
+}
+h2
+{
+    color: yellow;
+}
+h3
+{
+    color: white;
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    background-color:black;
+    justify-content: center;
+    align-items: center;
+    margin:0;
+    
+    
+}
+.box1{
+    background-color: rgba(158, 147, 147, 0.055);
+    height: 600px;
+    width: 350px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 2px 2px 3px yellow;
+
+}
+button{
+    background-color: gray;
+    height: 40px;
+    width: 250px;
+    margin: 5px;
+    border-radius: 10px;
+    color: light rgb(231, 221, 221);
+    color: rgb(248, 233, 233);
+
+}
+img{
+    border-radius: 50%;
+    
+    
+}
